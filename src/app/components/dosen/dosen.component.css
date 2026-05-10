@@ -1,0 +1,116 @@
+.page-container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 6px;
+}
+
+/* Title Bar */
+.title-box {
+  background: #0d2b75;
+  color: white;
+  text-align: center;
+  padding: 8px 0;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  letter-spacing: .4px;
+}
+
+/* Layout grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  border: 1px solid #d6d6d6;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 18px;
+  transition: 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  transform: translateY(-2px);
+}
+
+/* Flex layout inside card */
+.card-content {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 18px;
+  align-items: center;
+}
+
+/* Photo */
+.photo-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.photo {
+  width: 120px;
+  height: 135px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Text Section */
+.info {
+  text-align: left;
+}
+
+.nama {
+  margin: 0 0 6px 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.label {
+  font-weight: 600;
+}
+
+/* Button */
+.btn-detail {
+  margin-top: 10px;
+  padding: 6px 18px;
+  border: none;
+  background: #0d2b75;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-detail:hover {
+  opacity: .9;
+}
+
+.btn-back {
+  margin-top: 22px;
+  padding: 6px 20px;
+  border: none;
+  background: #1b3fa5;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-content {
+    grid-template-columns: 100px 1fr;
+  }
+
+  .photo {
+    width: 100px;
+    height: 115px;
+  }
+}

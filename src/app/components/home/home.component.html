@@ -1,0 +1,185 @@
+<!-- HERO SECTION -->
+<div class="relative h-[500px] bg-gradient-to-br overflow-hidden">
+  <div class="absolute inset-0 bg-blue-800 opacity-50 z-20"></div>
+  <img src="assets/image/gedung.jpg" class="absolute inset-0 w-full h-full object-cover object-center z-10" />
+
+  <div class="relative z-30 flex items-start justify-start h-full pt-24 pl-12">
+    <div class="text-white px-4 max-w-5xl text-left">
+      <h1 class="text-3xl md:text-4xl font-bold mb-2 tracking-wide">WELCOME TO OUR WEBSITE</h1>
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">
+        POLITEKNIK NEGERI MALANG <span class="text-yellow-400">PSDKU LUMAJANG</span>
+      </h1>
+
+      <p class="text-2xl md:text-3xl mb-4 font-semibold max-w-3xl">
+        Membawa Pendidikan Vokasi Unggulan POLINEMA langsung ke Lumajang.
+      </p>
+
+      <p class="text-lg md:text-xl mb-12 max-w-3xl leading-relaxed">
+        Akses fasilitas modern, kurikulum berbasis industri, dan pengalaman belajar mendalam untuk mempersiapkan karir yang kompetitif.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- WRAPPER: SLIDER + PENGUMUMAN -->
+<div class="w-full bg-[#1E2A78] py-10 px-6 flex flex-col lg:flex-row gap-10 justify-center items-center">
+
+ <!-- SLIDER -->
+<div class="w-full lg:w-[55%] rounded-xl shadow-lg overflow-hidden flex flex-col items-center">
+  <div class="slider-container w-full">
+    <div class="slider flex transition-transform duration-500 ease-in-out">
+      <img src="assets/image/1.png" class="w-full object-cover" />
+      <img src="assets/image/2.png" class="w-full object-cover" />
+      <img src="assets/image/3.png" class="w-full object-cover" />
+      <img src="assets/image/4.png" class="w-full object-cover" />
+    </div>
+  </div>
+
+    <!-- DOTS -->
+    <div class="slider-dots flex justify-center mt-4 gap-2">
+      <span (click)="goToSlide(0)" [class.active]="currentSlide === 0" class="w-3 h-3 rounded-full bg-blue-500 cursor-pointer"></span>
+      <span (click)="goToSlide(1)" [class.active]="currentSlide === 1" class="w-3 h-3 rounded-full bg-blue-500 cursor-pointer"></span>
+      <span (click)="goToSlide(2)" [class.active]="currentSlide === 2" class="w-3 h-3 rounded-full bg-blue-500 cursor-pointer"></span>
+      <span (click)="goToSlide(3)" [class.active]="currentSlide === 3" class="w-3 h-3 rounded-full bg-blue-500 cursor-pointer"></span>
+    </div>
+  </div>
+  <!-- PENGUMUMAN -->
+<div class="w-full lg:w-[40%] bg-[#1E2A78] p-6 rounded-xl shadow-lg">
+
+    <div class="bg-yellow-400 px-4 py-3 text-xl font-bold rounded">Pengumuman</div>
+
+    <div class="space-y-6 mt-6">
+
+       <a [routerLink]="['/pmb']" class="block">
+      <div class="flex gap-4 pb-6 border-b border-gray-500">
+        <img src="assets/image/surat.png" class="pengumuman-img" />
+        <p class="pengumuman-text">
+          Pengumuman Pembayaran Uang Kuliah Tunggal Mahasiswa Semester A TA 2025/2025.
+        </p>
+      </div>
+      </a>
+
+      <a [routerLink]="['/pmb']" class="block">
+      <div class="flex gap-4 pb-6 border-b border-gray-500 ">
+        <img src="assets/image/surat.png" class="pengumuman-img" />
+        <p class="pengumuman-text">
+          Pengumuman Tata Tertib Peserta Mandiri Lokal Tahun Akademik 2025/2026.
+        </p>
+      </div>
+    </a>
+
+
+       <a [routerLink]="['/pmb']" class="block">
+      <div class="flex gap-4 pb-6 border-b border-gray-500">
+        <img src="assets/image/surat.png " class="pengumuman-img" />
+        <p class="pengumuman-text">
+          Penerimaan Mahasiswa Baru Program Magister Terapan Sistem Informasi Akuntansi TA 2025/2026.
+        </p>
+      </div>
+    </a>
+    </div>
+
+
+    <div class="mt-8">
+  <button 
+    routerLink="/pmb"
+    class="bg-yellow-400 px-6 py-3 font-semibold rounded shadow hover:bg-yellow-500 transition w-full">
+    Lihat Semua Pengumuman
+  </button>
+    </div>
+  </div>
+</div>
+
+
+   <!-- STATS SECTION -->
+<div class="stats-wrapper">
+  
+  <div class="stats-card">
+      <div class="stats-icon">
+          <i class="fas fa-university"></i>
+      </div>
+      <div class="stats-number" [innerText]="displayStats[0]">0</div>
+      <div class="stats-label">Didirikan</div>
+  </div>
+
+  <div class="stats-card">
+      <div class="stats-icon">
+          <i class="fas fa-users"></i>
+      </div>
+      <div class="stats-number" [innerText]="displayStats[1]">0</div>
+      <div class="stats-label">Pengajar & Staff</div>
+  </div>
+
+  <div class="stats-card">
+      <div class="stats-icon">
+          <i class="fas fa-user-graduate"></i>
+      </div>
+      <div class="stats-number" [innerText]="displayStats[2]">0</div>
+      <div class="stats-label">Mahasiswa</div>
+  </div>
+
+
+  <div class="stats-card">
+      <div class="stats-icon">
+          <i class="fas fa-building"></i>
+      </div>
+      <div class="stats-number" [innerText]="displayStats[3]">0</div>
+      <div class="stats-label">PRODI PSDKU Lumajang</div>
+  </div>
+
+</div>
+
+
+
+
+
+<!-- NEWS SECTION -->
+<!-- Featured Programs -->
+<div class="bg-gradient-to-b from-gray-50 to-white py-20">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-bold text-gray-900 mb-4">Berita</h2>
+    </div>
+    <!-- Latest News -->
+    <div class="space-y-6">
+      <div
+        *ngFor="let item of news"
+        class="flex gap-5 pb-6 border-b border-gray-100 hover:bg-gray-50 p-4 rounded-lg transition-all cursor-pointer"
+        [routerLink]="['/berita', item.id]"
+      >
+        <img
+          [src]="item.image"
+          [alt]="item.title"
+          class="w-32 h-32 object-cover rounded-xl flex-shrink-0 shadow-md"
+        />
+        <div class="flex-1">
+          <h3
+            class="text-lg font-bold text-gray-900 mt-2 mb-2 hover:text-blue-600 transition-colors"
+          >
+            {{ item.title }}
+          </h3>
+          <p class="text-sm text-gray-600 mb-3 line-clamp-2">
+            {{ item.excerpt }}
+          </p>
+        </div>
+      </div>
+      <div class="mt-6 flex justify-end">
+        <button
+          class="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-md transition flex items-center"
+          [routerLink]="['/berita']"
+        >
+          Selengkapnya
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            class="inline-block ml-1"
+          >
+            <path d="M10 6l8 6-8 6V6z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,42 @@
+<div class="card shadow">
+  <div class="card-body">
+    <a routerLink="/admin/info-pmb" class="btn btn-secondary mb-3">← Kembali</a>
+
+    <h4 class="mb-3">{{ isEdit ? 'Edit Info PMB' : 'Tambah Info PMB' }}</h4>
+
+    <form [formGroup]="form" (ngSubmit)="save()">
+      <div class="mb-3">
+        <label class="form-label">Tahun Ajaran</label>
+        <input formControlName="thn_ajaran" class="form-control" />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Jalur Masuk</label>
+        <select formControlName="jalur_masuk" class="form-control">
+          <option value="" disabled>Pilih Jalur Masuk</option>
+          <option value="SNBP">SNBP</option>
+          <option value="UTBK">UTBK</option>
+          <option value="mandiri">Mandiri</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Persyaratan</label>
+        <textarea formControlName="persyaratan" class="form-control" rows="3"></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Langkah Pendaftaran</label>
+        <textarea formControlName="langkah_daftar" class="form-control" rows="3"></textarea>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Jadwal Selesai Pendaftaran</label>
+        <input formControlName="jadwal_selesai" type="date" class="form-control" />
+      </div>
+
+      <button class="btn btn-primary">Simpan</button>
+      <a routerLink="/admin/info-pmb" class="btn btn-secondary ms-2">Batal</a>
+    </form>
+  </div>
+</div>

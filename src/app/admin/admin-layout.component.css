@@ -1,0 +1,79 @@
+/* ========= BASE WRAPPER ========= */
+.admin-wrapper {
+  display: flex;
+  min-height: calc(100vh - 120px);
+}
+
+/* ========= SIDEBAR ========== */
+.admin-sidebar {
+  width: 250px;
+  background: #1e1f7a;
+  color: #fff;
+  position: sticky;
+  top: 120px; /* mengikuti header publik */
+  height: calc(100vh - 120px); /* tinggi sidebar = tinggi layar dikurangi header */
+  overflow-y: auto;
+  border-right: 1px solid #2c2d3a;
+  z-index: 5;
+}
+
+
+.sidebar-header {
+  background: #272936;
+  border-bottom: 1px solid #333545;
+}
+
+/* ========= MENU ============ */
+.sidebar-menu {
+  padding: 0;
+  margin: 0;
+}
+
+.nav-title {
+  padding: 12px 20px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
+  color: #9ca3af;
+}
+
+.nav-link {
+  color: #cbd5e1;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  transition: all .2s;
+}
+
+.nav-link:hover {
+  background: #3f40a5;
+  color: #fff;
+}
+
+.nav-link.active {
+  background: #004d87;
+  color: #fff !important;
+}
+
+.nav-link i {
+  font-size: 18px;
+}
+
+/* ========= MAIN CONTENT ========== */
+.admin-content {
+  margin-left: 100px;
+  margin-top: 120px;
+  padding: 30px;
+  padding-bottom: 80px; /* beri ruang supaya footer aman */
+  min-height: calc(100vh - 120px);
+}
+
+
+/* SCROLLBAR */
+.admin-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+.admin-sidebar::-webkit-scrollbar-thumb {
+  background: #3f3f55;
+  border-radius: 3px;
+}

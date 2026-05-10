@@ -23,7 +23,8 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
+                "input": "src/assets",
+                "output": "/assets/"
               }
             ],
             "styles": [
@@ -62,6 +63,9 @@
         },
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "proxyConfig": "proxy.conf.json"
+          },
           "configurations": {
             "production": {
               "buildTarget": "university-website:build:production"
@@ -70,6 +74,7 @@
               "buildTarget": "university-website:build:development"
             }
           },
+
           "defaultConfiguration": "development"
         },
         "extract-i18n": {
@@ -97,5 +102,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "62e407c6-63be-4d15-838c-8009f740b64c"
   }
 }

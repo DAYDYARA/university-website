@@ -1,0 +1,27 @@
+<div class="login-page">
+  <div class="overlay"></div>
+
+  <div class="login-container">
+    <img src="assets/image/POLINEMA.png" class="logo" alt="Logo Kampus">
+
+    <h2>Selamat Datang Admin</h2>
+    <p class="subtitle">Silakan login untuk mengelola sistem</p>
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <input
+        type="text"
+        placeholder="Username"
+        formControlName="username">
+
+      <input
+        type="password"
+        placeholder="Password"
+        formControlName="password">
+      
+      <div *ngIf="error" class="alert alert-danger text-center">
+        {{ error }}</div>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</div>

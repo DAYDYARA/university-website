@@ -1,0 +1,288 @@
+/* ==============================
+    1. VARIABLE & BASE STYLES
+============================== */
+:root {
+    /* Warna Utama Polinema */
+    --polinema-blue-dark: #0f1e4f; /* Top Bar & Mobile Background */
+    --polinema-blue-main: #005696; /* Main Nav Background */
+    --polinema-yellow: #fcd34d;   /* Highlight Text (Malang) */
+    --text-hover: #1e88e5;       /* Light Blue for Hover */
+    --top-bar-select-bg: #0b1740;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    width: 100%;
+    /* Shadow lebih halus */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+    background-color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: box-shadow 0.3s ease;
+}
+
+/* ==============================
+    2. TOP BAR
+============================== */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--polinema-blue-dark);
+    color: white;
+    padding: 0.5rem 2rem;
+    font-weight: 600;
+    font-size: 0.9rem; /* Sedikit lebih besar dari 0.875rem */
+}
+
+.top-bar .language-select-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.top-bar select {
+    background-color: var(--top-bar-select-bg);
+    border: 1px solid var(--top-bar-select-bg); /* Tambah border halus */
+    color: white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    font-weight: normal;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.top-bar select:hover {
+    background-color: #1a367e;
+}
+
+/* ==============================
+    3. MAIN NAVIGATION & LOGO
+============================== */
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--polinema-blue-main);
+    height: 80px;
+    padding: 0 2.25rem;
+    color: white;
+    font-size: 1.125rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none; /* Penting untuk link a tag */
+}
+
+.logo img {
+    height: 68px;
+    width: 64px;
+    object-fit: contain;
+}
+
+.logo .text {
+    margin-left: 0.75rem;
+    line-height: 1.2;
+}
+
+.logo .text .primary, .logo .text .secondary div {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.logo .text .secondary {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+}
+
+.logo .text .secondary .highlight {
+    color: var(--polinema-yellow);
+}
+
+.image-group {
+    display: flex;
+    gap: 1.5rem;
+    margin-left: 1.5rem;
+}
+
+.image-group img {
+    height: 64px;
+    width: 64px;
+    object-fit: contain;
+}
+
+/* ==============================
+    4. DESKTOP NAVIGATION MENU
+============================== */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem; /* Menambah sedikit jarak antar menu utama */
+}
+
+nav > a {
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+/* Active link style */
+nav > a.active-link { 
+    color: var(--polinema-yellow);
+}
+
+nav > a:hover {
+    color: var(--polinema-yellow); /* Ubah hover agar seragam dengan warna highlight */
+    background-color: rgba(255, 255, 255, 0.1); /* Efek background halus saat hover */
+}
+
+/* Dropdown Menu Styling */
+.dropdown {
+    position: relative;
+}
+
+.dropdown > a {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+/* Dropdown Arrow Styling */
+.dropdown > a svg {
+    color: white; /* Warna panah */
+    transition: transform 0.3s ease;
+}
+
+.dropdown:hover > a svg {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    min-width: 220px; /* Lebar lebih nyaman */
+    z-index: 50;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2); /* Shadow lebih kuat */
+    border-radius: 0.5rem;
+    overflow: hidden; /* Memastikan border-radius bekerja pada item di dalamnya */
+    padding: 0.5rem 0; /* Padding vertikal untuk menu */
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 0.75rem 1.25rem; /* Padding lebih besar */
+    color: #333;
+    font-weight: 400; /* Normal weight */
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-menu a:hover {
+    background: #e9f0ff; /* Light Blue BG */
+    color: var(--polinema-blue-main);
+    font-weight: 600; /* Sedikit penekanan saat hover */
+}
+
+/* Portal Button */
+.portal-btn {
+    margin-left: 0.5rem;
+    background: linear-gradient(to right, #2563EB, #7C3AED);
+    color: white !important; /* Overwrite hover color */
+    padding: 0.6rem 1.5rem; /* Padding lebih nyaman */
+    border-radius: 0.5rem;
+    font-weight: 700;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); /* Transisi lebih profesional */
+    border: none;
+}
+
+.portal-btn:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    transform: translateY(-2px) scale(1.02);
+    background: linear-gradient(to right, #1d4ed8, #6d28d9); /* Warna sedikit lebih gelap saat hover */
+}
+
+/* ==============================
+    5. MOBILE STYLES
+============================== */
+.mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+    /* Main Nav Adjustments */
+    .main-nav {
+        padding: 0 1rem;
+    }
+    
+    .image-group {
+        display: none; /* Sembunyikan gambar BLU/Berdampak di mobile */
+    }
+
+    nav {
+        display: none;
+    }
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    /* Mobile Menu Container */
+    .mobile-menu {
+        display: none;
+        background-color: var(--polinema-blue-dark);
+        color: white;
+        font-size: 1.1rem;
+        padding: 0.5rem 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .mobile-menu.active {
+        display: block;
+    }
+    .mobile-menu a {
+        display: block;
+        padding: 0.75rem 1rem;
+        font-weight: 500;
+        text-decoration: none;
+        color: white;
+        transition: background-color 0.2s;
+    }
+    .mobile-menu a:hover,
+    .mobile-menu a.active-link {
+        background-color: rgba(255, 255, 255, 0.1);
+        color: var(--polinema-yellow);
+    }
+    
+    .mobile-menu .portal-btn {
+        margin-top: 1rem;
+        margin-left: 1rem;
+        margin-right: 1rem;
+        padding: 0.75rem 1rem;
+        text-align: center;
+        width: auto;
+    }
+}

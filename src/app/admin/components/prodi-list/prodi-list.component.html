@@ -1,0 +1,35 @@
+<div class="card shadow border-0">
+  <div class="card-body">
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4 class="fw-bold m-0">Daftar Prodi</h4>
+      <!-- Bisa pakai routerLink langsung atau method di TS -->
+      <a routerLink="/admin/prodi/add" class="btn btn-primary">+ Tambah Prodi</a>
+    </div>
+
+    <table class="table table-striped table-bordered mt-3">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Nama Prodi</th>
+          <th style="width: 140px;">Aksi</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let p of list">
+          <td>{{ p.id_prodi || p.idProdi }}</td>
+          <td>{{ p.nama_prodi || p.namaProdi }}</td>
+          <td>
+            <!-- binding array style juga oke -->
+            <a [routerLink]="['/admin/prodi/edit', (p.id_prodi || p.idProdi)]"
+               class="btn btn-sm btn-warning me-2">Edit</a>
+
+            <button class="btn btn-sm btn-danger" (click)="delete(p.id_prodi || p.idProdi)">Hapus</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+</div>

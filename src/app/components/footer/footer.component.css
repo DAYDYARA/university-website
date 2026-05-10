@@ -1,0 +1,114 @@
+.footer {
+  width: 100%;
+}
+
+.container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 24px;
+}
+
+.footer-logo-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+@media (min-width: 768px) {
+  .footer-logo-box {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.footer-logo-images {
+  display: flex;
+  gap: 16px;
+}
+
+.footer-logo-img {
+  height: 64px;
+  width: 64px;
+  object-fit: contain;
+}
+
+.footer-title {
+  font-family: "Cinzel", serif;
+  line-height: 1.2;
+}
+
+.title-small {
+  font-size: 24px;
+  color: white;
+}
+
+.title-large {
+  font-size: 24px;
+  color: #f7c000;
+  font-weight: bold;
+}
+
+/*** GRID ***/
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.footer-heading {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  color: #d1d5db;
+  line-height: 1.7;
+}
+
+.footer-icon-text {
+  display: flex;
+  align-items: start;
+  gap: 8px;
+}
+
+/*** LINE ***/
+.footer-line {
+  border-top: 1px solid #374151;
+  margin-top: 40px;
+  padding-top: 24px;
+}
+
+/*** BOTTOM BAR ***/
+.footer-bottom {
+  background: #005696;
+  padding: 24px 40px;
+}
+
+.footer-bottom-inner {
+  max-width: 1280px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  color: white;
+  cursor: pointer;
+}

@@ -1,0 +1,43 @@
+<div class="card shadow">
+  <div class="card-body">
+    <div class="d-flex justify-content-between mb-3">
+      <h4>Hasil Seleksi</h4>
+      <button class="btn btn-primary" (click)="add()">+ Tambah Hasil</button>
+    </div>
+
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>Prodi</th>
+            <th>Tahun</th>
+            <th>Jalur</th>
+            <th>Pendaftar</th>
+            <th>Diterima</th>
+            <th>File</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let h of list">
+            <td>{{ h.id_hasil }}</td>
+            <td>{{ h.prodi }}</td>
+            <td>{{ h.tahun }}</td>
+            <td>{{ h.jalur }}</td>
+            <td>{{ h.daftar }}</td>
+            <td>{{ h.diterima }}</td>
+            <td>
+             <a [href]="'http://localhost:8080' + h.file" target="_blank" class="btn btn-sm btn-info">Lihat</a>
+            </td>
+            <td>
+              <button class="btn btn-sm btn-warning me-1" (click)="edit(h.id_hasil)">Edit</button>
+              <button class="btn btn-sm btn-danger" (click)="delete(h.id_hasil)">Hapus</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</div>

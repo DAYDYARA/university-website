@@ -1,0 +1,62 @@
+<div class="relative h-[400px] w-full overflow-hidden">
+  <div class="absolute inset-0 bg-blue-900/30 z-20"></div>
+  <img src="assets/image/gedung A.jpg" class="absolute inset-0 w-full h-full object-cover z-10" alt="Background">
+
+  <div class="absolute z-30 inset-0 flex flex-col items-center justify-center text-center">
+    <h1 class="text-6xl font-black text-white drop-shadow-2xl uppercase tracking-tighter">Kurikulum</h1>
+    <h2 class="text-3xl font-medium text-white drop-shadow-lg mt-2 italic">POLINEMA PSDKU LUMAJANG</h2>
+  </div>
+</div>
+
+<div class="bg-white py-12">
+  <div class="max-w-7xl mx-auto px-6">
+    
+    <div class="flex items-stretch h-14 mb-8">
+      <div class="w-3 bg-blue-600"></div>
+      <div class="bg-[#1a237e] flex items-center px-8 clip-trapezoid">
+        <span class="text-white text-xl font-bold border-b-2 border-white leading-tight uppercase">Kurikulum</span>
+      </div>
+    </div>
+
+    <div class="text-gray-700 text-lg mb-10 leading-relaxed">
+      <p>
+        Halaman ini menyajikan informasi detail mengenai kurikulum yang diterapkan pada program studi di 
+        <span class="font-bold text-black">Polinema PSDKU Lumajang</span>. Kurikulum dirancang untuk mencetak lulusan yang kompeten dan siap kerja sesuai standar industri.
+      </p>
+    </div>
+
+    <div class="bg-gray-50 border border-gray-200 rounded-xl p-8 flex flex-col items-center shadow-inner">
+      
+      
+      <div class="relative group cursor-pointer max-w-4xl border-4 border-white shadow-xl rounded-lg overflow-hidden" 
+           (click)="openImage()">
+        <img src="assets/image/Klender.png" 
+             class="w-full h-auto transition duration-300 group-hover:scale-[1.02] group-hover:brightness-90" 
+             alt="Kalender Akademik">
+        
+        <div class="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity">
+          <span class="bg-white/90 text-[#1a237e] px-6 py-2 rounded-full font-bold">PERBESAR GAMBAR</span>
+        </div>
+      </div>
+
+      <div class="mt-8">
+        <button (click)="downloadFile()" 
+                class="bg-[#1a237e] hover:bg-blue-800 text-white px-8 py-3 rounded-full font-bold shadow-lg transition duration-300 flex items-center gap-2">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="Group 4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          DOWNLOAD KURIKULUM (PDF)
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="isModalOpen" 
+     class="fixed inset-0 z-[999] bg-black/95 flex items-center justify-center p-4"
+     (click)="closeImage()">
+  <button class="absolute top-5 right-5 text-white text-4xl hover:text-red-500 transition">&times;</button>
+  <img [src]="'assets/image/Klender.png'" 
+       class="max-w-full max-h-[90vh] object-contain shadow-2xl animate-in zoom-in-95 duration-300"
+       (click)="$event.stopPropagation()">
+</div>

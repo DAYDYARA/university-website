@@ -1,0 +1,50 @@
+<!-- HEADER IMAGE -->
+<div class="relative h-72 w-full overflow-hidden rounded-b-2xl shadow-lg">
+  <img
+    [src]="newsData?.image"
+    class="absolute inset-0 w-full h-full object-cover brightness-50"
+  />
+
+  <div class="absolute inset-0 flex items-end p-10">
+    <h1 class="text-white text-4xl font-extrabold leading-tight drop-shadow-lg">
+      {{ newsData?.title }}
+    </h1>
+  </div>
+</div>
+
+<!-- BREADCRUMB -->
+<div class="max-w-5xl mx-auto mt-6 px-4 text-sm text-gray-600">
+  <span class="cursor-pointer hover:text-blue-600" routerLink="/">Beranda</span>
+  <span class="mx-2">›</span>
+  <span class="cursor-pointer hover:text-blue-600" routerLink="/berita"
+    >Berita</span
+  >
+  <span class="mx-2">›</span>
+  <span class="font-semibold text-gray-700">{{ newsData?.title }}</span>
+</div>
+
+<!-- CONTENT -->
+<div class="max-w-5xl mx-auto mt-10 px-4" *ngIf="newsData">
+  <!-- Featured Image -->
+  <img
+    [src]="newsData.image"
+    class="w-full h-80 object-cover rounded-xl shadow-md mb-8"
+  />
+
+  <!-- Article Content -->
+  <div class="prose max-w-none text-lg leading-relaxed text-gray-800">
+    <p class="mb-6">
+      {{ newsData.excerpt }}
+    </p>
+  </div>
+
+  <!-- Back Button -->
+  <div class="mt-10 mb-8">
+    <button
+      class="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg shadow-md transition"
+      (click)="back()"
+    >
+      ← Kembali
+    </button>
+  </div>
+</div>

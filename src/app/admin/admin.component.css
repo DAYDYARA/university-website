@@ -1,0 +1,21 @@
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: #0064e0;
+}
+
+.sidebar .nav-link {
+  font-size: 1.1rem;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.content {
+  background: #f7f9fc;
+  min-height: 100vh;
+}

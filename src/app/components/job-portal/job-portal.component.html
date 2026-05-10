@@ -1,0 +1,43 @@
+<div class="job-wrapper">
+
+  <!-- HEADER -->
+  <div class="job-header">
+    <h3>JOB / pekerjaan</h3>
+  </div>
+
+  <!-- EXPLORE PARTNER -->
+  <section class="partner-section">
+    <h4>Explore Partner</h4>
+    <p>
+      Jelajahi profil perusahaan untuk menemukan tempat kerja yang tepat bagi Anda.
+    </p>
+
+    <div class="partner-grid">
+      <div class="partner-card" *ngFor="let p of partners">
+        <img [src]="p.logo" alt="">
+        <h5>{{ p.name }}</h5>
+        <span class="badge">{{ p.jobs }} pekerjaan</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOB LIST -->
+  <section class="job-list">
+    <div class="job-card" *ngFor="let j of jobs">
+      <div class="job-head">
+        <div>
+          <h4>{{ j.company }}</h4>
+          <h5>{{ j.position }}</h5>
+          <p class="location">{{ j.location }}</p>
+        </div>
+        <img [src]="j.logo" class="job-logo">
+      </div>
+
+      <p class="category">{{ j.category }}</p>
+      <p class="desc">{{ j.desc }}</p>
+
+      <p class="posted">{{ j.posted }}</p>
+    </div>
+  </section>
+
+</div>

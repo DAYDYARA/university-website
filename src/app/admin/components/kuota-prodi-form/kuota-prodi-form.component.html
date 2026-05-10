@@ -1,0 +1,33 @@
+<div class="card shadow">
+  <div class="card-body">
+    <a routerLink="/admin/kuota-prodi" class="btn btn-secondary mb-3">← Kembali</a>
+
+    <h4 class="mb-3">{{ isEdit ? 'Edit Kuota Prodi' : 'Tambah Kuota Prodi' }}</h4>
+
+    <form [formGroup]="form" (ngSubmit)="save()">
+      <div class="mb-3">
+        <label class="form-label">Program Studi</label>
+        <select formControlName="idProdi" class="form-select">
+          <option value="">-- Pilih Prodi --</option>
+          <option *ngFor="let p of prodis" [value]="p.idProdi">{{ p.nama_prodi }}</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Info PMB</label>
+        <select formControlName="idInfoPmb" class="form-select">
+          <option value="">-- Pilih Info --</option>
+          <option *ngFor="let i of infos" [value]="i.idInfoPmb">{{ i.thn_ajaran }} - {{ i.jalur_masuk }}</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Jumlah Kuota</label>
+        <input formControlName="jumKuota" class="form-control" type="number" />
+      </div>
+
+      <button class="btn btn-primary">Simpan</button>
+      <a routerLink="/admin/kuota-prodi" class="btn btn-secondary ms-2">Batal</a>
+    </form>
+  </div>
+</div>

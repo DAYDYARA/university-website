@@ -1,0 +1,30 @@
+<!-- HEADER -->
+<div class="dashboard-header">
+  <h4>Dashboard Admin</h4>
+  <button class="btn btn-danger btn-sm" (click)="logout()">
+    Logout
+  </button>
+</div>
+
+<!-- DASHBOARD CARDS -->
+<div class="dashboard-grid">
+  <div class="dashboard-card">
+    <h6>Total Prodi</h6>
+    <h2>{{ totalProdi }}</h2>
+  </div>
+
+  <div class="dashboard-card">
+    <h6>Total Info PMB</h6>
+    <h2>{{ totalInfo }}</h2>
+  </div>
+
+  <div class="dashboard-card">
+    <h6>Total Kuota</h6>
+    <h2>{{ totalKuota }}</h2>
+  </div>
+
+  <div class="dashboard-card">
+    <h6>Hasil Seleksi</h6>
+    <h2>{{ totalSeleksi }}</h2>
+  </div>
+</div>

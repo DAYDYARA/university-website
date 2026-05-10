@@ -1,0 +1,52 @@
+<div class="alumni-container">
+
+  <h2 class="title">Data Alumni</h2>
+
+  <div class="filter-row">
+
+    <div class="filter-box">
+      <label>Prodi</label>
+      <select [(ngModel)]="filterProdi">
+        <option value="">Semua Prodi</option>
+        <option *ngFor="let p of prodiList" [value]="p">{{ p }}</option>
+      </select>
+    </div>
+
+    <div class="filter-box">
+      <label>Angkatan</label>
+      <select [(ngModel)]="filterAngkatan">
+        <option value="">Semua Angkatan</option>
+        <option *ngFor="let a of angkatanList" [value]="a">{{ a }}</option>
+      </select>
+    </div>
+
+  </div>
+
+  <table class="alumni-table">
+    <thead>
+      <tr>
+        <th style="width:90px">Foto</th>
+        <th>Nama</th>
+        <th>Prodi</th>
+        <th>Angkatan</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let a of filteredAlumni">
+
+        <td>
+          <img
+            [src]="a.foto || 'assets/alumni/default.png'"
+            class="alumni-photo">
+        </td>
+
+        <td>{{ a.nama }}</td>
+        <td>{{ a.prodi }}</td>
+        <td>{{ a.angkatan }}</td>
+
+      </tr>
+    </tbody>
+  </table>
+
+</div>

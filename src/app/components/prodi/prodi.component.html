@@ -1,0 +1,53 @@
+<header class="prodi-hero">
+  <div class="hero-overlay">
+    <h1>PRODI</h1>
+    <p>POLINEMA PSDKU LUMAJANG</p>
+  </div>
+</header>
+
+<main class="prodi-container">
+  <div class="blue-label">
+    <span>JURUSAN</span>
+  </div>
+
+  <section class="about-section">
+    <h2>Tentang Program Studi</h2>
+    <p>Kampus Cabang memiliki berbagai program studi unggulan yang dirancang untuk menjawab tantangan dunia kerja modern. Setiap program studi difokuskan pada penguasaan teori, praktik, dan teknologi terkini untuk membentuk lulusan yang kompeten, kreatif, dan siap bersaing di era global.</p>
+  </section>
+
+  <section class="vision-mission-box">
+    <h3>Visi dan Misi Umum Program Studi</h3>
+    <div class="content">
+      <div class="item">
+        <strong>Visi:</strong>
+        <p>Menjadi lembaga pendidikan unggul yang menghasilkan lulusan berintegritas, profesional, dan berdaya saing global.</p>
+      </div>
+      <div class="item">
+        <strong>Misi:</strong>
+        <ol>
+          <li>Menyelenggarakan pendidikan berbasis teknologi dan kebutuhan industri.</li>
+          <li>Mengembangkan penelitian dan inovasi di berbagai bidang keilmuan.</li>
+          <li>Menjalin kerja sama dengan dunia industri dan pemerintah.</li>
+          <li>Membentuk lulusan yang beretika, kreatif, dan adaptif terhadap perubahan zaman.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <div class="prodi-grid">
+    <div class="prodi-card" *ngFor="let item of programs">
+      <div class="card-header">
+        <h4>{{ item.title }}</h4>
+      </div>
+      <div class="card-body">
+        <p>{{ item.description }}</p>
+        <strong>Kompetensi Lulusan:</strong>
+        <ul>
+          <li *ngFor="let comp of item.competencies">{{ comp }}</li>
+        </ul>
+        <p><strong>Prospek Karier:</strong> {{ item.career }}</p>
+        <button class="btn-selengkapnya">Selengkapnya</button>
+      </div>
+    </div>
+  </div>
+</main>

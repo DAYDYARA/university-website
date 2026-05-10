@@ -1,0 +1,115 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= HERO LOKASI ================= */
+.hero-lokasi {
+  position: relative;
+  width: 100%;
+  height: 75vh;
+  min-height: 500px;
+  overflow: hidden;
+}
+
+/* BACKGROUND IMAGE */
+.hero-lokasi .hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 1;
+}
+
+/* OVERLAY */
+.hero-lokasi .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 40, 90, 0.6);
+  z-index: 2;
+}
+
+/* TEXT */
+.hero-lokasi .hero-text {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-align: center;
+}
+
+.hero-lokasi .hero-text h1 {
+  font-size: 56px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.hero-lokasi .hero-text p {
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+/* ================= BUTTON ================= */
+.lokasi-button {
+  display: flex;
+  justify-content: center;
+  margin: 50px 0;
+}
+
+.lokasi-button a {
+  background: #0b4da2;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 40px;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.lokasi-button a:hover {
+  background: #083a7a;
+}
+
+/* ================= MAP ================= */
+.lokasi-map {
+  background: #f4f6f9;
+  padding: 60px 20px;
+}
+
+.map-card {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.map-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero-lokasi {
+    height: 60vh;
+  }
+
+  .hero-lokasi .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-lokasi .hero-text p {
+    font-size: 16px;
+  }
+}

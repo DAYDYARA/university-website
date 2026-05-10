@@ -1,0 +1,30 @@
+/* Efek miring pada label biru */
+.clip-trapezoid {
+  clip-path: polygon(0 0, 85% 0, 100% 100%, 0% 100%);
+  padding-right: 4rem !important;
+}
+
+/* Tipografi */
+h1 {
+  font-family: 'Arial Black', sans-serif;
+  letter-spacing: -2px;
+}
+
+.italic-text {
+  font-family: 'Georgia', serif;
+}
+
+/* Animasi untuk modal */
+@keyframes zoomIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.animate-zoom {
+  animation: zoomIn 0.2s ease-out;
+}
+
+/* Tambahan untuk tombol agar kursor pointer */
+button {
+  cursor: pointer;
+}

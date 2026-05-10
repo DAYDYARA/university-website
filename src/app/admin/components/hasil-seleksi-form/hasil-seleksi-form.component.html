@@ -1,0 +1,43 @@
+<div class="card shadow">
+  <div class="card-body">
+    <a routerLink="/admin/hasil-seleksi" class="btn btn-secondary mb-3">← Kembali</a>
+
+    <h4 class="mb-3">{{ isEdit ? 'Edit Hasil Seleksi' : 'Tambah Hasil Seleksi' }}</h4>
+
+    <form (ngSubmit)="submit()">
+      <div class="mb-3">
+        <label class="form-label">Program Studi</label>
+        <select [(ngModel)]="model.idProdi" name="idProdi" class="form-select" required>
+          <option value="">-- Pilih Prodi --</option>
+          <option *ngFor="let p of prodis" [value]="p.idProdi">{{ p.nama_prodi }}</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Info PMB</label>
+        <select [(ngModel)]="model.idInfoPmb" name="idInfoPmb" class="form-select" required>
+          <option value="">-- Pilih Info --</option>
+          <option *ngFor="let i of infos" [value]="i.idInfoPmb">{{ i.thn_ajaran }} - {{ i.jalur_masuk }}</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Jumlah Pendaftar</label>
+        <input [(ngModel)]="model.daftar" name="daftar" class="form-control" type="number" />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Jumlah Diterima</label>
+        <input [(ngModel)]="model.diterima" name="diterima" class="form-control" type="number" />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">File (pdf/jpg/png)</label>
+        <input type="file" (change)="onFileSelected($event)" class="form-control" />
+      </div>
+
+      <button class="btn btn-primary">Simpan</button>
+      <a routerLink="/admin/hasil-seleksi" class="btn btn-secondary ms-2">Batal</a>
+    </form>
+  </div>
+</div>

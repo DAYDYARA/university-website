@@ -1,0 +1,32 @@
+<div class="page-container">
+
+  <div class="title-box">
+    {{ title }}
+  </div>
+
+  <div class="grid">
+    <div class="card" *ngFor="let d of dosenList">
+
+      <div class="card-content">
+
+        <div class="photo-wrapper">
+          <img [src]="d.foto" class="photo" alt="Foto Dosen" />
+        </div>
+
+        <div class="info">
+          <h3 class="nama">{{ d.nama }}</h3>
+
+          <p><span class="label">NIP:</span> {{ d.nip }}</p>
+          <p><span class="label">Prodi:</span> {{ d.prodi }}</p>
+          <p><span class="label">Email:</span> {{ d.email }}</p>
+
+          <button class="btn-detail">Detail Dosen</button>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <button class="btn-back" (click)="goBack()">Kembali</button>
+</div>

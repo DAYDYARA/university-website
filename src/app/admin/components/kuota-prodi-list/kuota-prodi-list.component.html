@@ -1,0 +1,36 @@
+<div class="card shadow">
+  <div class="card-body">
+    <div class="d-flex justify-content-between mb-3">
+      <h4>Kuota Prodi</h4>
+      <button class="btn btn-primary" (click)="add()">+ Tambah Kuota</button>
+    </div>
+
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>Prodi</th>
+            <th>Tahun</th>
+            <th>Jalur</th>
+            <th>Kuota</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let k of list">
+            <td>{{ k.id_kuota }}</td>
+            <td>{{ k.prodi }}</td>
+            <td>{{ k.tahun }}</td>
+            <td>{{ k.jalur }}</td>
+            <td>{{ k.kuota }}</td>
+            <td>
+              <button class="btn btn-sm btn-warning me-1" (click)="edit(k.id_kuota)">Edit</button>
+              <button class="btn btn-sm btn-danger" (click)="delete(k.id_kuota)">Hapus</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

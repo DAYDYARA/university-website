@@ -1,0 +1,308 @@
+/* ===========================
+   GLOBAL RESET & FEEL
+=========================== */
+body {
+  font-family: "Inter", "Nunito", Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(180deg, #f3f6fa, #eef2f7);
+  color: #1f2937;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+.pmb-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 16px 80px;
+  text-align: center;
+}
+
+/* ===========================
+   HERO TITLE
+=========================== */
+.main-title {
+  font-size: clamp(26px, 4vw, 36px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #0f172a;
+  margin: 35px 0 10px;
+}
+
+.sub-title {
+  font-size: 18px;
+  color: #475569;
+  margin-bottom: 30px;
+}
+
+/* ===========================
+   BUTTON GROUP
+=========================== */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.btn {
+  padding: 14px 32px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0d6efd, #004ed5);
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(13,110,253,0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(13,110,253,0.45);
+}
+
+.btn-secondary {
+  background: #fff0f2;
+  color: #b42318;
+  border: 1px solid #fecdd3;
+}
+
+.btn-secondary:hover {
+  background: #ffe4e6;
+}
+
+/* ===========================
+   HERO IMAGE
+=========================== */
+.pmb-image {
+  width: 100%;
+  max-width: 1000px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin: 0 auto 70px;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.15);
+}
+
+/* ===========================
+   SECTION TITLE
+=========================== */
+.pmb-title {
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 800;
+  margin: 60px 0 30px;
+  color: #0f172a;
+}
+
+/* ===========================
+   SELECTION PATHS
+=========================== */
+.selection-paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.path-card {
+  background: white;
+  padding: 28px 24px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.path-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #0d6efd, transparent);
+  opacity: 0.05;
+}
+
+.path-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+.path-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #0d1b3e;
+  margin-bottom: 4px;
+}
+
+.path-subtitle {
+  font-size: 0.95rem;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.btn-daftar {
+  margin-top: 10px;
+  display: inline-block;
+  background: linear-gradient(135deg, #0d6efd, #004ed5);
+  color: white;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s;
+}
+
+.btn-daftar:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(13,110,253,0.4);
+}
+
+/* ===========================
+   INFO CARD (CRUD)
+=========================== */
+.info-card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ===========================
+   TABLE STYLE
+=========================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+  margin-top: 20px;
+}
+
+th {
+  background: linear-gradient(135deg, #004ed5, #003bb0);
+  color: white;
+  padding: 14px;
+  font-size: 0.95rem;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.95rem;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===========================
+   BIAYA TABLE
+=========================== */
+.biaya-table table {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* ===========================
+   FILE CARD
+=========================== */
+.important-files {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.file-card {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.file-card:hover {
+  transform: translateY(-6px);
+}
+
+.btn-download {
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.25s;
+}
+
+.btn-download:hover {
+  transform: translateY(-3px);
+}
+/* ===========================
+   PROGRAM STUDI - SEJAJAR
+=========================== */
+.pmb-container ul {
+  list-style: none;
+  padding: 10px 0;
+  margin: 30px auto 0;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.pmb-container ul::-webkit-scrollbar {
+  height: 6px;
+}
+
+.pmb-container ul::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 10px;
+}
+
+.pmb-container ul li {
+  min-width: 260px;
+  flex-shrink: 0;
+  background: white;
+  padding: 18px 20px;
+  border-radius: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+/* ICON */
+.pmb-container ul li::before {
+  content: "🎓";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: linear-gradient(135deg, #0d6efd, #004ed5);
+  color: white;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+/* HOVER */
+.pmb-container ul li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 36px rgba(0,0,0,0.15);
+}

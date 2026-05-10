@@ -1,0 +1,304 @@
+/* ==============================
+   GLOBAL VARIABLES
+============================== */
+:root {
+    --color-primary-blue: #1E2A78;
+    --color-secondary-yellow: #F7C000;
+    --color-background-dark: #121A43;
+    --padding-main: 20px;
+    --border-radius-main: 8px;
+}
+
+/* ==============================
+   BODY
+============================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* ==============================
+   SECTION WRAPPER
+============================== */
+.section-wrapper {
+    width: 100%;
+    padding: var(--padding-main);
+    box-sizing: border-box;
+    background: var(--color-primary-blue);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+@media (min-width: 1024px) {
+    .section-wrapper {
+        grid-template-columns: 2.5fr 1fr;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+}
+
+/* ==============================
+   SLIDER
+============================== */
+.slider-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+    position: relative;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+    width: 100%;
+}
+
+.slider img {
+    width: 100%;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* ==============================
+   DOTS
+============================== */
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;   /* Diperbesar agar tidak menyentuh gambar */
+    gap: 8px;
+    position: relative;
+    z-index: 10;        /* Supaya tidak tertimpa gambar */
+}
+
+.slider-dots span {
+    width: 10px;  
+    height: 10px;
+    background: #3b82f6;
+    border-radius: 50%; 
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider-dots span.active {
+    background: #facc15;
+    transform: scale(1.2);
+}
+
+
+/* ==============================
+   PENGUMUMAN
+============================== */
+.pengumuman-img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.pengumuman-text {
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 1.4rem;
+}
+
+.pengumuman-card {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.pengumuman-card:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .pengumuman-img {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+/* ==============================
+   BERITA & NEWS BLOCK
+============================== */
+.news-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.news-block {
+    background: var(--color-background-dark);
+    padding: var(--padding-main);
+    border-radius: var(--border-radius-main);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s, background 0.3s;
+}
+
+.news-block:hover {
+    transform: translateY(-3px);
+    background: rgba(18, 26, 67, 0.95);
+}
+
+.news-block h3 {
+    background: var(--color-secondary-yellow);
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 4px;
+    color: black;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.news-block ul {
+    padding: 0;
+    margin: 0 0 18px 0;
+    list-style: none;
+}
+
+.news-block ul li {
+    margin-bottom: 12px;
+}
+
+.news-block ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.news-block ul li a:hover {
+    color: var(--color-secondary-yellow);
+}
+
+/* ==============================
+   SEARCH BOX
+============================== */
+.search-box {
+    margin-top: 20px;
+    display: flex;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px 12px;
+    border: none;
+    outline: none;
+    font-size: 1em;
+}
+
+.search-box button {
+    width: 45px;
+    border: none;
+    background: var(--color-secondary-yellow);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-box button:hover {
+    background: #ffdb60;
+}
+
+.search-box button svg {
+    stroke: var(--color-primary-blue);
+}
+
+/* ==============================
+   STATS SECTION — UPDATED WITH ICON
+============================== */
+.stats-wrapper {
+    width: 100%;
+    padding: 50px 0;
+    background: #F5C02A;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    border-radius: 10px 10px 0 0;
+}
+
+.stats-card {
+    background: #B58D20;
+    width: 20%;
+    min-width: 210px;
+    height: 160px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.stats-card:hover {
+    transform: scale(1.12);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, .35);
+}
+
+/* 🔥 TAMBAHAN ICON */
+.stats-icon {
+    font-size: 38px;
+    color: #ffffff;
+    margin-bottom: 8px;
+    transition: transform .35s ease;
+}
+
+.stats-card:hover .stats-icon {
+    transform: scale(1.2);
+}
+
+.stats-number {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.stats-label {
+    font-size: 1.02rem;
+    font-weight: 500;
+    color: #ffffff;
+    margin-top: 6px;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .stats-card {
+        width: 43%;
+    }
+}
+
+/* HP */
+@media (max-width: 600px) {
+    .stats-card {
+        width: 86%;
+        height: 140px;
+    }
+
+    .stats-number {
+        font-size: 2rem;
+    }
+
+    .stats-label {
+        font-size: .95rem;
+    }
+}

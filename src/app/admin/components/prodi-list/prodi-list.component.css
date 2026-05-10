@@ -1,0 +1,10 @@
+/* src/app/admin/components/prodi-list/prodi-list.component.css */
+.panel{ background:#fff; padding:18px; border-radius:12px; box-shadow:0 6px 20px rgba(7,17,27,0.06); }
+.header{ display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.table-wrap{ overflow:auto; }
+table{ width:100%; border-collapse:collapse; }
+table th, table td{ padding:10px; border-bottom:1px solid #eef4f8; text-align:left; }
+.btn{ padding:8px 12px; border-radius:8px; cursor:pointer; border:none; }
+.btn.primary{ background:var(--accent); color:#042026; font-weight:700; }
+.btn.danger{ background:#ffecec; color:#b91c1c; border:1px solid #ffd6d6; }
+.loading{ color:var(--muted); padding:8px 0; }

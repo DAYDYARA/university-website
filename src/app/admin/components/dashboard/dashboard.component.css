@@ -1,0 +1,143 @@
+/* =====================================================
+   DASHBOARD ADMIN — OPTIMIZED VERSION
+   ===================================================== */
+
+:host {
+  display: block;
+  /* Mengubah min-height agar tidak memaksa full screen jika konten sedikit */
+  min-height: auto; 
+  padding: 40px;
+  background-color: #f8fafc; /* Warna abu yang lebih soft */
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Container Utama untuk membatasi tinggi area putih jika diperlukan */
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* =====================================================
+   HEADER
+   ===================================================== */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.dashboard-header h4 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+  letter-spacing: -0.025em;
+}
+
+.btn-danger {
+  background-color: #ef4444;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: white;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-danger:hover {
+  background-color: #dc2626;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(239, 68, 68, 0.3);
+}
+
+/* =====================================================
+   GRID LAYOUT
+   ===================================================== */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* =====================================================
+   CARD MODERN STYLE
+   ===================================================== */
+
+.dashboard-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px 24px;
+  /* Shadow lebih halus (Soft UI) */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Accent top line - Dibuat sedikit lebih tebal dan melengkung */
+.dashboard-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 100%;
+}
+
+/* =====================================================
+   CARD COLORS (Gradient yang lebih modern)
+   ===================================================== */
+
+.dashboard-card:nth-child(1)::before { background: linear-gradient(90deg, #3b82f6, #2563eb); }
+.dashboard-card:nth-child(2)::before { background: linear-gradient(90deg, #10b981, #059669); }
+.dashboard-child::before { background: linear-gradient(90deg, #f59e0b, #d97706); }
+.dashboard-card:nth-child(4)::before { background: linear-gradient(90deg, #f43f5e, #e11d48); }
+
+/* =====================================================
+   TYPOGRAPHY
+   ===================================================== */
+
+.dashboard-card h6 {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #64748b;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.dashboard-card h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1;
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  :host { padding: 20px; }
+  .dashboard-grid { grid-template-columns: 1fr; }
+  .dashboard-header { flex-direction: row; align-items: center; }
+}

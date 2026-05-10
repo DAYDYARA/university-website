@@ -1,0 +1,143 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ================= HERO ================= */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 75vh;   /* ⬅️ INI KUNCI UTAMA */
+  overflow: hidden
+}
+
+/* BACKGROUND IMAGE */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 1;
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 40, 90, 0.6);
+  z-index: 2;
+}
+
+/* HERO TEXT */
+.hero-text {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 8px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+/* ================= CONTENT ================= */
+.content {
+  background: #f4f6f9;
+  padding: 60px 20px;
+}
+
+/* ================= CARD ================= */
+.card {
+  max-width: 1000px;
+  margin: auto;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 6px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  background: #0b4da2;
+  color: #ffffff;
+  padding: 12px;
+  text-align: center;
+  border-radius: 4px;
+  margin-bottom: 30px;
+}
+
+/* FOTO + TEKS */
+.card-body {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.content-img {
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.content-text {
+  flex: 1;
+}
+
+.content-text p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+  color: #333;
+  text-align: justify;
+}
+
+/* TEKS BAWAH */
+.card-bottom-text p {
+  margin-bottom: 15px;
+  line-height: 1.7;
+  color: #333;
+  text-align: justify;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero {
+    height: 300px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+  }
+
+  .card-body {
+    flex-direction: column;
+  }
+
+  .content-img {
+    width: 100%;
+    max-width: 300px;
+    margin: auto;
+  }
+}

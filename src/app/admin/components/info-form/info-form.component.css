@@ -1,0 +1,8 @@
+.form-control {
+  color: #212529;
+  background-color: #fff;
+}
+
+.form-control::placeholder {
+  color: #6c757d;
+}

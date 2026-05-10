@@ -1,0 +1,148 @@
+<div class="relative h-[520px] w-full overflow-hidden">
+  <!-- Background Image -->
+  <img
+    src="assets/image/sarpras.jpeg"
+    class="absolute inset-0 w-full h-full object-cover"
+  />
+
+  <!-- Overlay Biru Transparan -->
+  <div class="absolute inset-0 bg-blue-900 opacity-50"></div>
+
+  <!-- TEKS DI ATAS GAMBAR -->
+  <div
+    class="absolute inset-0 flex flex-col justify-center items-center px-10 md:px-20 text-white text-center z-20"
+  >
+    <!-- Judul: font tegas -->
+    <h1 class="text-4xl md:text-8xl font-bold mb-3 font-serif">SARPRAS</h1>
+
+    <!-- Deskripsi: font modern -->
+    <p
+      class="text-lg md:text-5xl max-w-2xl leading-relaxed font-sans font-light"
+    >
+      POLINEMA PSDKU LUMAJANG
+    </p>
+  </div>
+</div>
+
+<!-- HEADER SARANA & FASILITAS -->
+<div class="w-full flex mt-16 mb-14 px-6">
+  <div class="relative flex items-center">
+    <!-- Kotak biru muda di kiri -->
+    <div class="w-4 h-[71px] bg-blue-500"></div>
+
+    <!-- Kotak utama biru tua -->
+    <div
+      class="bg-[#191C7C] text-white py-3 px-10 text-3xl font-semibold relative flex items-center h-[71px]"
+    >
+      <div>
+        Sarana & Fasilitas
+        <div class="w-full h-[3px] bg-white mt-2"></div>
+      </div>
+
+      <!-- Segitiga miring kanan (dibuat ulang agar sama persis) -->
+      <div
+        class="absolute top-1/2 -translate-y-1/2 right-[-209px] w-0 h-0 border-t-[71px] border-t-transparent border-b-[0px] border-l-[210px] border-l-[#191C7C]"
+      ></div>
+    </div>
+  </div>
+</div>
+
+<!-- BAGIAN KOTAK BESAR -->
+<div class="w-full flex justify-center mb-20">
+  <div class="rounded-xl p-10 w-[85%] bg-white">
+    <!-- GRID 3 KOLOM -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+      <!-- ITEM 1 -->
+      <div class="shadow-md rounded-xl p-4 bg-white">
+        <img
+          src="assets/image/gedungA.png"
+          class="w-full h-48 object-cover rounded-md"
+        />
+        <h3 class="font-semibold text-center mt-3 text-gray-800">Gedung A</h3>
+        <button
+          routerLink="/sarana-fasilitas/gedungA"
+          class="mt-2 px-4 py-1 bg-gray-200 rounded-full text-sm mx-auto block"
+        >
+          Selengkapnya
+        </button>
+      </div>
+
+      <!-- ITEM 2 -->
+      <div class="shadow-md rounded-xl p-4 bg-white">
+        <img
+          src="assets/image/gedungB.png"
+          class="w-full h-48 object-cover rounded-md"
+        />
+        <h3 class="font-semibold text-center mt-3 text-gray-800">Gedung B</h3>
+        <button
+          routerLink="/sarana-fasilitas/gedungB"
+          class="mt-2 px-4 py-1 bg-gray-200 rounded-full text-sm mx-auto block"
+        >
+          Selengkapnya
+        </button>
+      </div>
+
+      <!-- ITEM 3 -->
+      <div class="shadow-md rounded-xl p-4 bg-white">
+        <img
+          src="assets/image/tro.png"
+          class="w-full h-48 object-cover rounded-md"
+        />
+        <h3 class="font-semibold text-center mt-3 text-gray-800">
+          Bengkel TRO
+        </h3>
+        <button
+          routerLink="/sarana-fasilitas/bengkelTRO"
+          class="mt-2 px-4 py-1 bg-gray-200 rounded-full text-sm mx-auto block"
+        >
+          Selengkapnya
+        </button>
+      </div>
+
+      <!-- ITEM 4 -->
+      <div class="shadow-md rounded-xl p-4 bg-white">
+        <img
+          src="assets/image/gedungc.png"
+          class="w-full h-48 object-cover rounded-md"
+        />
+        <h3 class="font-semibold text-center mt-3 text-gray-800">Gedung C</h3>
+        <button
+          routerLink="/sarana-fasilitas/gedungC"
+          class="mt-2 px-4 py-1 bg-gray-200 rounded-full text-sm mx-auto block"
+        >
+          Selengkapnya
+        </button>
+      </div>
+
+      <!-- ITEM 5 -->
+      <div class="shadow-md rounded-xl p-4 bg-white">
+        <img
+          src="assets/image/kantin.png"
+          class="w-full h-48 object-cover rounded-md"
+        />
+        <h3 class="font-semibold text-center mt-3 text-gray-800">KANTIN</h3>
+        <button
+          routerLink="/sarana-fasilitas/kantin"
+          class="mt-2 px-4 py-1 bg-gray-200 rounded-full text-sm mx-auto block"
+        >
+          Selengkapnya
+        </button>
+      </div>
+
+      <!-- ITEM 6 -->
+      <div class="shadow-md rounded-xl p-4 bg-white">
+        <img
+          src="assets/image/parkiran.png"
+          class="w-full h-48 object-cover rounded-md"
+        />
+        <h3 class="font-semibold text-center mt-3 text-gray-800">PARKIR</h3>
+        <button
+          routerLink="/sarana-fasilitas/parkir"
+          class="mt-2 px-4 py-1 bg-gray-200 rounded-full text-sm mx-auto block"
+        >
+          Selengkapnya
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

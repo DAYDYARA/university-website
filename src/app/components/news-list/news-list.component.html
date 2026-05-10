@@ -1,0 +1,31 @@
+<div class="relative h-[400px] w-full overflow-hidden">
+  <img src="assets/image/Gedung2.jpg" class="absolute inset-0 w-full h-full object-cover" />
+  <div class="absolute inset-0 flex flex-col items-center justify-center text-white z-10 header-overlay-text">
+    <h1 class="drop-shadow-2xl">Berita</h1>
+    <p class="drop-shadow-lg">POLINEMA PSDKU LUMAJANG</p>
+  </div>
+</div>
+
+<div class="news-container">
+  
+  <div class="banner-wrapper"> 
+    <div class="berita-banner-v2">
+      <span>Berita Kampus</span>
+    </div>
+  </div>
+
+  <div class="news-list-wrapper">
+    <div *ngFor="let item of newsList" class="news-item">
+      
+      <div class="news-image-box">
+        <img [src]="item.image" (click)="openDetail(item.id)" class="news-image-card" alt="{{ item.title }}" />
+      </div>
+
+      <div class="news-text-box" (click)="openDetail(item.id)">
+        <h2 class="news-title">{{ item.title }}</h2>
+        <p class="news-excerpt">{{ item.excerpt }}</p>
+      </div>
+
+    </div>
+  </div>
+</div>

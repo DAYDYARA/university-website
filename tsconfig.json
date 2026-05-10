@@ -1,5 +1,4 @@
-/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
-/* To learn more about Angular compiler options: https://angular.dev/reference/configs/angular-compiler-options. */
+/* File: tsconfig.json */
 {
   "compileOnSave": false,
   "compilerOptions": {
@@ -22,7 +21,16 @@
     "lib": [
       "ES2022",
       "dom"
-    ]
+    ],
+    
+    // 🚨 KOREKSI PATHING DITAMBAHKAN 🚨
+    "baseUrl": "./src", 
+    "paths": {
+      // @app/* akan menunjuk ke src/app/*
+      "@app/*": [
+        "app/*"
+      ]
+    }
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,

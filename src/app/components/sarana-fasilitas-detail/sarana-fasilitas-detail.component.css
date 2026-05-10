@@ -1,0 +1,68 @@
+.container-wrapper {
+  width: 100%;
+  padding: 20px 50px;
+}
+
+.title-box {
+  background: #3A4DFF;
+  width: max-content;
+  padding: 10px 25px;
+  margin-bottom: 20px;
+}
+
+.title-box h2 {
+  color: white;
+  font-weight: 600;
+  margin: 0;
+}
+
+.content {
+  display: flex;
+  gap: 25px;
+}
+
+.left-box {
+  width: 30%;
+  background: #eaf4ff;
+  padding: 25px;
+  border-left: 5px solid #3A4DFF;
+}
+
+.left-box h3 {
+  margin-top: 0;
+  font-weight: bold;
+}
+
+.deskripsi {
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+.fasilitas-list ol {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.right-box {
+  width: 70%;
+}
+
+.right-box img {
+  width: 100%;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.btn-kembali {
+  margin-top: 20px;
+  padding: 8px 20px;
+  background: #3A4DFF;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-kembali:hover {
+  opacity: 0.8;
+}

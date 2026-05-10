@@ -1,0 +1,96 @@
+/* Card utama */
+.card {
+  border-radius: 14px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  background-color: #ffffff;
+}
+
+/* Body card */
+.card-body {
+  padding: 28px 32px;
+}
+
+/* Judul form */
+.card-body h4 {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+/* Tombol kembali */
+.card-body > .btn-secondary {
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 6px 14px;
+}
+
+/* Label */
+.form-label {
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+/* Input & select */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1px solid #cbd5e1;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Fokus input */
+.form-control:focus,
+.form-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Input file */
+input[type="file"] {
+  padding: 8px 12px;
+}
+
+/* Spasi antar field */
+.mb-3 {
+  margin-bottom: 18px !important;
+}
+
+/* Tombol simpan */
+.btn-primary {
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 8px 18px;
+}
+
+/* Tombol batal */
+.btn-secondary {
+  border-radius: 10px;
+  font-weight: 600;
+  padding: 8px 18px;
+}
+
+/* Hover tombol */
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: translateY(-1px);
+  transition: transform 0.2s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-body {
+    padding: 20px;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .btn + .btn {
+    margin-left: 0 !important;
+  }
+}

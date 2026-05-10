@@ -1,0 +1,226 @@
+<header class="bg-white shadow-md sticky top-0 z-40">
+  <div class="max-w-9x1 mx-auto px">
+
+    <!-- Top bar -->
+    <div class="bg-blue-950 text-white text-base py-2 px-8 flex justify-between items-center font-semibold">
+      <span class="grow">POLITEKNIK NEGERI MALANG KAMPUS LUMAJANG</span>
+      <div class="flex items-center gap-2">
+      </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <div class="flex items-center justify-between h-20 px-9 text-white text-lg" style="background-color: #005696;">
+      <!-- Logo -->
+      <a routerLink="/" class="flex items-center cursor-pointer space-x-2">
+       <img src="assets/image/POLINEMA.png" class="h-17 w-16 object-contain" />
+        <div class="ml-3 leading-tight">
+          <div class="text-xl font-bold text-white">POLITEKNIK NEGERI </div>
+          <div class="flex items-baseline gap-2">
+    <div class="text-xl font-bold text-yellow-500">
+        MALANG
+    </div>
+    <div class="text-xl font-bold text-white">PSDKU LUMAJANG</div>
+  </div>
+        </div>
+      </a> 
+      <div class="flex items-center justify-start gap-6 ml-6">
+        <img src="assets/image/BLU.png" class="h-16 w-16 object-contain" />
+        <img src="assets/image/Berdampak.png" class="h-16 w-16 object-contain" />
+      </div>
+      <div class="flex items-center justify-start h-20 px-9 text-white text-lg" style="background-color: #005696;">
+  </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-1">
+  <!-- HOME tanpa dropdown -->
+  <a routerLink="/"
+     class="px-4 py-2 rounded-lg font-semibold transition-all text-white hover:text-blue-600">
+    Home
+  </a>
+
+  <!-- PROGRAMS dengan dropdown -->
+  <div class="relative group">
+    <a routerLink="/programs"
+       class="px-2 py-2 rounded-lg font-semibold transition-all text-white hover:text-blue-600 flex items-center">
+      Akademik
+      <svg class="ml-1 w-4 h-4 text-gray-500 group-hover:text-blue-600 transition-transform duration-200 transform group-hover:rotate-180"
+           xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      </svg>
+    </a>
+
+    <!-- Dropdown isi menu di bawah Programs -->
+    <div class="absolute left-0 top-full hidden group-hover:block bg-white shadow-lg py-2 w-48 z-50">
+      <a routerLink="/pmb" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+        PMB
+      </a>
+      <a routerLink="/kalender" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+        Kalender Akademik
+      </a>
+      <a routerLink="/berita" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+        Berita
+      </a>
+      <a routerLink="/kurikulum" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+        Kurikulum
+      </a>
+      <a routerLink="/Prodi" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+        Prodi
+      </a>
+      <a routerLink="/jadwal-kuliah" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+        Jadwal Kuliah
+      </a>
+    </div>
+  </div>
+
+ <!--drop down layanan-->
+<div class="relative group">
+  <a routerLink="/admissions"
+       class="px-2 py-2 rounded-lg font-semibold transition-all text-white hover:text-blue-600 flex items-center">
+      Tentang Polinema
+      <svg class="ml-1 w-4 h-4 text-gray-500 group-hover:text-blue-600 transition-transform duration-200 transform group-hover:rotate-180"
+           xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+      </svg>
+    </a>
+
+    <!-- Dropdown isi menu di bawah Layanan -->
+        <div class="absolute left-0 top-full hidden group-hover:block bg-white py-2 w-48 z-50">
+          <a routerLink="/lokasi" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+            Lokasi
+          </a>
+          <a routerLink="//visi-misi" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+            Visi - Misi 
+          </a>
+          <a routerLink="/sejarah" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+            Sejarah 
+          </a>
+          <a routerLink="/profile-singkat" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+            Profi Singkat
+          </a>
+          <a routerLink="/logo-maskot" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+            Logo dan maskot
+          </a>
+          <a routerLink="/sistem-pendidikan" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+            Sistem Pendidikan
+          </a>
+        </div>
+      </div>
+
+<!-- KEHIDUPAN KAMPUS dengan dropdown -->
+        <div class="relative group">
+          <button
+            class="px-2 py-2 rounded-lg font-semibold transition-all text-white hover:text-blue-600 flex items-center group"
+          >
+            Kehidupan Kampus
+            <svg
+              class="ml-1 w-4 h-4 text-gray-500 group-hover:text-blue-600 transition-transform duration-200 transform group-hover:rotate-180"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </button>
+
+          <!-- Dropdown Menu -->
+          <div
+            class="absolute left-0 top-full hidden group-hover:block bg-white shadow-lg py-2 w-56 z-50"
+          >
+            <a
+              routerLink="/campus-life"
+              class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+            >
+              Kehidupan kampus
+            </a>
+            <a
+              routerLink="/sarana-fasilitas"
+              class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+            >
+              Sarana dan fasilitas
+            </a>
+            <a
+              routerLink="/ukm"
+              class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+            >
+              UKM
+            </a>
+            <a
+              routerLink="/struktur-kepemimpinan"
+              class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+            >
+              Struktur organisasi
+            </a>
+            <a
+              routerLink="/data-mahasiswa"
+              class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600"
+            >
+              Mahasiswa aktif
+            </a>
+          </div>
+        </div>
+
+  <!-- INFORMASI dengan dropdown -->
+<div class="relative group">
+  <a routerLink="/about"
+     class="px-2 py-2 rounded-lg font-semibold transition-all text-white hover:text-blue-600 flex items-center">
+    Informasi
+    <svg class="ml-1 w-4 h-4 text-gray-300 group-hover:text-blue-600 transition-transform duration-200 transform group-hover:rotate-180"
+         xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </a>
+
+  <!-- Dropdown Menu -->
+  <div class="absolute left-0 top-full hidden group-hover:block bg-white shadow-lg py-2 w-56 z-50">
+    <a routerLink="/job-portal" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+      Job Portal
+    </a>
+    <a routerLink="/alumni" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+      Alumni
+    </a>
+    <a routerLink="/dosen" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600">
+      Dosen
+    </a>
+  </div>
+</div>
+
+
+  <!-- Tombol Portal -->
+  <a routerLink="/portal"
+     class="ml-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-6 py-2 rounded-lg font-semibold hover:shadow-lg transition-all">
+    Portal
+  </a>
+</nav>
+
+      <!-- Mobile Menu Button -->
+      <button class="lg:hidden p-2 text-white" (click)="toggleMobileMenu()">
+        <lucide-icon [img]="mobileMenuOpen ? X : Menu" [size]="28"></lucide-icon>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div *ngIf="mobileMenuOpen" class="lg:hidden py-4 border-t bg-blue-900 text-white text-lg">
+      <a *ngFor="let item of navigation"
+         [routerLink]="item.path"
+         (click)="closeMobileMenu()"
+         routerLinkActive="text-white bg-blue-700"
+         [routerLinkActiveOptions]="{exact: item.path === '/'}"
+         class="block w-full text-left px-4 py-3 font-semibold text-white hover:bg-blue-800">
+        {{ item.name }}
+      </a>
+      <a routerLink="/portal"
+         (click)="closeMobileMenu()"
+         class="block w-full text-left px-4 py-3 font-semibold text-white bg-blue-600 mt-2 rounded-lg">
+        Student Portal
+      </a>
+    </div>
+
+  </div>
+</header>
+

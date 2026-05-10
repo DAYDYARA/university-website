@@ -1,0 +1,56 @@
+    /* ============================
+    SECTION TITLE
+    ============================ */
+    .section-title {
+        position: relative;
+        display: inline-block;
+        margin-left: -10px; /* Lebih ke ujung kiri */
+        padding: 14px 85px 14px 35px; /* Lebih besar */
+        background: #111872; /* Biru tua */
+        font-size: 26px;
+        font-weight: bold;
+        color: white;
+        font-style: italic;
+        clip-path: polygon(0 0, 82% 0, 100% 100%, 0 100%);
+    }
+
+    /* Garis biru vertikal kiri */
+    .section-title::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 6px; /* Lebih tebal */
+        height: 100%;
+        background: #0047FF;
+    }
+
+    /* Garis bawah teks */
+    .section-title span {
+        position: relative;
+    }
+
+    .section-title span::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -3px;
+        width: 100%;
+        height: 2px;
+        background: white;
+    }
+
+    /* ============================
+    HOVER CARD (TEKS TIMBUL)
+    ============================ */
+    .hover-card {
+        transition: transform 0.35s ease,
+                    box-shadow 0.35s ease,
+                    background-color 0.35s ease;
+    }
+
+    .hover-card:hover {
+        transform: scale(1.05) translateY(-4px);
+        box-shadow: 0 12px 25px rgba(0, 80, 200, 0.25);
+        background-color: rgba(255, 255, 255, 0.9);
+    }

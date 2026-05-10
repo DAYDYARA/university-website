@@ -1,0 +1,152 @@
+<div class="pmb-container">
+
+  <!-- ================= HERO ================= -->
+  <h1 class="main-title">
+    Informasi Penerimaan Mahasiswa Baru
+    Politeknik Negeri Malang
+  </h1>
+
+  <p class="sub-title">PMB PSDKU Lumajang</p>
+
+  <div class="button-group">
+    <a href="https://spmb.polinema.ac.id/pendaftaran/login"
+       class="btn btn-primary">
+      Pendaftaran →
+    </a>
+
+    
+    <a href="assets/image/BROSUR.pdf"
+       download
+       class="btn btn-secondary">
+      Pengumuman ⚠
+    </a>
+  </div>
+
+  <img src="assets/IMG_0108.JPG"
+       alt="PMB Polinema"
+       class="pmb-image">
+
+  <!-- ================= JALUR PMB ================= -->
+  <h2 class="pmb-title">
+    Daftar Jalur PMB Polinema PSDKU Lumajang
+  </h2>
+
+  <div class="selection-paths">
+
+    <div class="path-card">
+      <div class="path-title">SNBP</div>
+      <div class="path-subtitle">Tanpa tes</div>
+      <div class="path-titel">Biaya</div>
+      <div class="path-subtitle">Gratis</div>
+      <a class="btn-daftar">Daftar</a>
+    </div>
+
+    <div class="path-card">
+      <div class="path-title">SNBT</div>
+      <div class="path-subtitle">Tes CBT</div>
+      <div class="path-titel">Biaya</div>
+      <div class="path-subtitle">Rp 250.000</div>
+      <a class="btn-daftar">Daftar</a>
+    </div>
+
+    <div class="path-card">
+      <div class="path-title">Mandiri</div>
+      <div class="path-subtitle">Prestasi & Rapor</div>
+      <div class="path-titel">Biaya</div>
+      <div class="path-subtitle">Rp 300.000</div>
+      <a class="btn-daftar">Daftar</a>
+    </div>
+
+  </div>
+
+  <!-- ================= INFO PMB (CRUD) ================= -->
+  <h2 class="pmb-title mt-10">Informasi PMB</h2>
+
+  <div *ngIf="loading">Loading data...</div>
+
+  <div *ngIf="!loading && infoPmb.length === 0">
+    Belum ada informasi PMB
+  </div>
+
+  <div *ngFor="let pmb of infoPmb"
+       class="info-card mb-4 p-4 border rounded">
+
+    <h3 class="font-bold">{{ pmb.judul }}</h3>
+    <p>{{ pmb.deskripsi }}</p>
+  </div>
+
+  <!-- ================= PRODI ================= -->
+  <h2 class="pmb-title mt-10">Program Studi</h2>
+
+  <ul>
+    <li *ngFor="let p of prodiList">
+      {{ p.nama_prodi }}
+    </li>
+  </ul>
+
+  <!-- ================= KUOTA ================= -->
+  <h2 class="pmb-title mt-10">Kuota PMB</h2>
+
+  <table>
+    <tr>
+      <th>Prodi</th>
+      <th>Tahun</th>
+      <th>Jalur</th>
+      <th>Kuota</th>
+    </tr>
+    <tr *ngFor="let k of kuotaList">
+      <td>{{ k.prodi }}</td>
+      <td>{{ k.tahun }}</td>
+      <td>{{ k.jalur }}</td>
+      <td>{{ k.kuota }}</td>
+    </tr>
+  </table>
+
+  <!-- ================= HASIL ================= -->
+  <h2 class="pmb-title mt-10">Hasil Seleksi</h2>
+
+  <table>
+    <tr>
+      <th>Prodi</th>
+      <th>Tahun</th>
+      <th>Jalur</th>
+      <th>Daftar</th>
+      <th>Diterima</th>
+    </tr>
+    <tr *ngFor="let h of hasilList">
+      <td>{{ h.prodi }}</td>
+      <td>{{ h.tahun }}</td>
+      <td>{{ h.jalur }}</td>
+      <td>{{ h.daftar }}</td>
+      <td>{{ h.diterima }}</td>
+    </tr>
+  </table>
+
+  <!-- ================= BIAYA ================= -->
+  <div class="biaya-table mt-10">
+    <table>
+      <tr><th>Program</th><th>Biaya</th></tr>
+      <tr><td>D3</td><td>Rp 3.200.000</td></tr>
+      <tr><td>D4</td><td>Rp 4.100.000</td></tr>
+    </table>
+  </div>
+
+  <!-- ================= FILE ================= -->
+<div class="important-files mt-10">
+
+  <div class="file-card">
+    <h4>Brosur PMB</h4>
+    <a class="btn-download" href="assets/image/BROSUR.pdf" download>
+      Download
+    </a>
+  </div>
+
+  <div class="file-card">
+    <h4>Panduan Pendaftaran</h4>
+    <a class="btn-download" href="assets/image/BROSUR.pdf" download>
+      Download
+    </a>
+  </div>
+
+</div>
+

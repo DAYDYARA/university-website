@@ -1,0 +1,73 @@
+<!-- HEADER FOTO KEGIATAN -->
+<div class="relative w-full h-[520px] overflow-hidden">
+  <img [src]="strukturOrgan.gambar" class="w-full h-full object-cover" />
+  <div class="absolute inset-0 bg-black/20"></div>
+</div>
+
+<!-- JUDUL / BAR ORGANISASI -->
+<div class="w-full mt-10">
+  <div class="relative bg-[#0E4A80] h-14 shadow-md w-full md:w-[420px] ml-10">
+    <span
+      class="absolute inset-0 flex items-center justify-center text-white font-bold tracking-wide"
+    >
+      {{ strukturOrgan.nama }}
+    </span>
+  </div>
+</div>
+
+<!-- BACKGROUND ABU (AREA KONTEN) -->
+<div class="bg-gray-100 py-16 mt-12">
+
+  <!-- LEMBARAN PUTIH -->
+  <div class="max-w-6xl mx-auto bg-white rounded-md shadow-xl px-8 md:px-16 py-12">
+
+    <!-- GAMBAR STRUKTUR ORGANISASI -->
+    <div class="w-full md:w-[80%] mx-auto">
+      <img
+        *ngFor="let foto of strukturOrgan?.galeri"
+        [src]="foto"
+        class="w-full mb-12 shadow-md"
+      />
+    </div>
+
+    <!-- VISI -->
+    <div class="flex flex-col items-center">
+      <h2 class="text-[#0E4A80] font-bold text-lg tracking-wide mb-4 text-center">
+        VISI
+      </h2>
+
+      <p class="max-w-3xl text-left leading-relaxed font-semibold">
+        {{ strukturOrgan.visi }}
+      </p>
+    </div>
+
+    <!-- MISI -->
+    <div class="flex flex-col items-center mt-10">
+      <h2 class="text-[#0E4A80] font-bold text-lg tracking-wide mb-4 text-center">
+        MISI
+      </h2>
+
+      <ol class="max-w-3xl list-decimal list-inside space-y-2 text-left font-semibold">
+        <li *ngFor="let m of strukturOrgan.misi">
+          {{ m }}
+        </li>
+      </ol>
+    </div>
+
+    <!-- GARIS ORANGE -->
+    <div class="mt-14 flex justify-center">
+      <div class="h-1 w-1/2 bg-orange-500"></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- TOMBOL KEMBALI -->
+<div class="max-w-6xl mx-auto px-6 mt-16 mb-24">
+  <button
+    routerLink="/struktur-kepemimpinan"
+    class="px-8 py-3 bg-[#0E4A80] text-white rounded-md shadow hover:bg-blue-900 transition font-semibold"
+  >
+    ← Kembali
+  </button>
+</div>

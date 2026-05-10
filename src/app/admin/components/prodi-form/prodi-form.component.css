@@ -1,0 +1,4 @@
+/* src/app/admin/components/prodi-form/prodi-form.component.css */
+.panel{ background:#fff; padding:20px; border-radius:12px; box-shadow:0 6px 20px rgba(7,17,27,0.06); }
+.txt{ width:100%; padding:10px; border-radius:8px; border:1px solid #e6eef6; margin:8px 0 12px; }
+.actions{ display:flex; gap:12px; }
